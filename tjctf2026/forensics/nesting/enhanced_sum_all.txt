@@ -1,0 +1,3 @@
+equals, plus, period, colon, right parenthesis, slash, nine, right parenthesis, r, question
+mark, greater than, q, for, uppercase F, percent, period, back tick, eight, dollar, back tick,
+back slash.

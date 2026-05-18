@@ -1,0 +1,1 @@
+Note: nesting.mp4 (83MB original challenge file) omitted due to git size limits. See WRITEUP.md for analysis.

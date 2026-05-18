@@ -1,0 +1,22 @@
+seg_00: bold/fold
+seg_01: plus
+seg_02: period
+seg_03: coloun
+seg_04: parents
+seg_05: black
+seg_06: nine
+seg_07: right
+seg_08: parents
+seg_09: r
+seg_10: great
+seg_11: then
+seg_12: q or u
+seg_13: four
+seg_14: set/bet
+seg_15: period
+seg_16: eight
+seg_17: dolar
+seg_18: 
+seg_19: 
+
+combined: bold/fold plus period coloun parents black nine right parents r great then q or u four set/bet period eight dolar

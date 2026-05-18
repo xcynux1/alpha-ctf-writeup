@@ -1,0 +1,25 @@
+{
+  "uVar27_hash": "0xdd8db706389d19fe",
+  "Var59_hash": "0x8e0c6885592271ce",
+  "uVar46": 7,
+  "size_text": 12288,
+  "arrays_lengths": {
+    "local_390": 37,
+    "local_36b": 26,
+    "data1_lV38": 26,
+    "data2_lV50": 26,
+    "data3_lV1": 26,
+    "fin1_lV2": 26,
+    "fin2_lV4": 26,
+    "fin3_lV3": 26,
+    "edge1_lV5": 325,
+    "edge2_lV6": 325,
+    "edge3_lV34": 325,
+    "matrix_lV7": 676,
+    "bias_lV8": 26,
+    "finalN_lV9": 26,
+    "extra28": 28,
+    "text_lV40": 12288
+  },
+  "tail_hash": 2859498860
+}
